@@ -1,0 +1,8 @@
+sentence-transformers
+chromadb
+streamlit
+PyPDF
+pdfplumber
+requests
+tqdm
+python-dotenv
