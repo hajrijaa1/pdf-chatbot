@@ -1,4 +1,4 @@
-# Virtual environment
+﻿# Virtual environment
 .venv/
 .venv_backup/
 
@@ -20,3 +20,20 @@ chroma_db/
 # OS files
 .DS_Store
 Thumbs.db
+
+.venv/
+.venv_stari/
+venv/
+__pycache__/
+*.pyc
+cache_indeksa/
+chroma_db/
+pdf_korpus/
+*.pdf
+*.xlsx
+*.csv
+*.log
+logs/
+rezultati*/
+*.env
+*.zip

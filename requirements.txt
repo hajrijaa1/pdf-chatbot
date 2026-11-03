@@ -1,8 +1,12 @@
 sentence-transformers
 chromadb
 streamlit
-PyPDF
+PyPDF2
 pdfplumber
 requests
-tqdm
-python-dotenv
+psutil
+numpy
+pandas
+openpyxl
+rank-bm25
+scikit-learn
